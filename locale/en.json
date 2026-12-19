@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin health check",
+    "description": "Checks watched plugins for load failures after DSH starts: incompatible versions, failed entries and entries that never became ready are reported in the system prompt. Run /plugin-health to check again. The checker uses optional DSH services and has a fallback path, so an interface change in a new DSH release does not break the checker itself."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "dsh-plugin-health-inspector",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DSH 启动后检查受监视的插件是否失效：不兼容、加载失败或未就绪都会报告在系统提示里，也可随时运行 /plugin-health 重新检查。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin-health",
+    "health-check",
+    "diagnostics",
+    "plugin-manager"
+  ],
+  "license": "MIT",
+  "author": "newz-max",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/newz-max/dsh-plugin-health-inspector.git"
+  },
+  "homepage": "https://github.com/newz-max/dsh-plugin-health-inspector",
+  "bugs": {
+    "url": "https://github.com/newz-max/dsh-plugin-health-inspector/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}

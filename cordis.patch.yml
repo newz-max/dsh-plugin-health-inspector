@@ -1,0 +1,4 @@
+- insert:
+    - id: plugin-health-check
+      name: dsh-plugin-health-inspector
+      config: {}
